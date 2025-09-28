@@ -53,3 +53,30 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# ==========================
+# Quartus / FPGA project generated files
+# ==========================
+# Quartus project files
+source/Processor.qpf
+source/Processor.qsf
+source/Processor.qws
+source/Processor_assignment_defaults.qdf
+source/Processor_nativelink_simulation.rpt
+source/qar_info.json
+
+# Quartus incremental / output directories
+source/db/
+source/incremental_db/
+source/output_files/
+source/simulation/
+
+# ==========================
+# Backup and temporary files
+# ==========================
+# SystemVerilog / Verilog backup files
+source/*.sv.bak
+source/*.v.bak
+
+# Other temp files
+source/*.txt
